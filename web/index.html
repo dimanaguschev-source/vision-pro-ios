@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090e16">
+  <meta name="description" content="Vision Pro — управление камерами видеонаблюдения">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Vision Pro">
+  <title>Vision Pro</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div><div class="brand">VISION <span>PRO</span></div><div class="page-title" id="pageTitle">Камеры</div></div>
+      <button class="round-btn" id="addBtn" aria-label="Добавить камеру">＋</button>
+    </header>
+    <main id="mainContent">
+      <div class="section-kicker"><span class="pulse"></span> СИСТЕМА МОНИТОРИНГА <span class="demo">ПРОТОТИП</span></div>
+      <article class="camera-card">
+        <div class="preview">
+          <div class="preview-top"><span class="status"><i></i> Не подключена</span><span class="live">LIVE</span></div>
+          <div class="no-video"><div class="camera-symbol">◉</div><b>Видеопоток недоступен</b><small>Подключение камеры ещё не настроено</small></div>
+          <div class="preview-bottom"><span>4G • PTZ</span><span>HsXMQQFD</span></div>
+        </div>
+        <div class="camera-info"><div class="camera-icon">⌁</div><div class="camera-name"><b>Дом</b><small>V380 Pro • 4G камера</small></div><span class="chevron">›</span></div>
+      </article>
+      <button class="add-card" id="addCard"><span class="plus">＋</span><span><b>Добавить камеру</b><small>Подключить новую камеру</small></span><span class="chevron">›</span></button>
+      <div class="notice"><span>ⓘ</span><p>Это первая веб-версия Vision Pro. Совместимость с камерой HsXMQQFD и получение видеопотока пока проверяются. Приложение не подключается к V380 автоматически.</p></div>
+      <section class="feature-grid"><div class="feature"><span>◉</span><b>Видео</b><small>В разработке</small></div><div class="feature"><span>⌖</span><b>PTZ</b><small>В разработке</small></div><div class="feature"><span>♫</span><b>Аудио</b><small>В разработке</small></div></section>
+    </main>
+    <nav class="tabbar" aria-label="Основная навигация">
+      <button class="tab active" data-tab="cameras"><span>▣</span>Камеры</button>
+      <button class="tab" data-tab="events"><span>♧</span>События</button>
+      <button class="tab" data-tab="settings"><span>⚙</span>Настройки</button>
+    </nav>
+  </div>
+  <dialog id="addDialog"><form method="dialog"><div class="dialog-head"><b>Добавить камеру</b><button class="close" aria-label="Закрыть">×</button></div><label>Название камеры<input value="Дом" id="cameraName"></label><label>Модель<input value="HsXMQQFD" disabled></label><p class="dialog-note">Сопряжение пока не реализовано. Не вводите сюда пароль, QR-код или данные SIM-карты.</p><button class="primary" value="close">Понятно</button></form></dialog>
+  <script src="./app.js"></script>
+</body>
+</html>
