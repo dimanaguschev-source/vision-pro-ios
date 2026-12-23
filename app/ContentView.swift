@@ -171,7 +171,7 @@ private enum AppTab: String, CaseIterable, Identifiable {
     }
     var icon: String {
         switch self {
-        case .cameras: " видеокамера"
+        case .cameras: "video"
         case .events: "bell"
         case .settings: "gearshape"
         }
