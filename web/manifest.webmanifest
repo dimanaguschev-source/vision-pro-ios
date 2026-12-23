@@ -1,0 +1,15 @@
+{
+  "name": "Vision Pro",
+  "short_name": "Vision Pro",
+  "description": "Управление камерами видеонаблюдения",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090e16",
+  "theme_color": "#090e16",
+  "icons": [
+    {"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
